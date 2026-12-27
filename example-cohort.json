@@ -1,0 +1,65 @@
+{
+  "confirmed_active_at_decision_time": true,
+  "rows": [
+    {
+      "Call Failure": 0,
+      "Complains": 0,
+      "Subscription Length": 22,
+      "Charge Amount": 1,
+      "Seconds of Use": 3000,
+      "Frequency of use": 20,
+      "Frequency of SMS": 10,
+      "Distinct Called Numbers": 8,
+      "Tariff Plan": 1
+    },
+    {
+      "Call Failure": 4,
+      "Complains": 1,
+      "Subscription Length": 21,
+      "Charge Amount": 2,
+      "Seconds of Use": 1200,
+      "Frequency of use": 12,
+      "Frequency of SMS": 2,
+      "Distinct Called Numbers": 7,
+      "Tariff Plan": 1
+    },
+    {
+      "Call Failure": 1,
+      "Complains": 0,
+      "Subscription Length": 30,
+      "Charge Amount": 3,
+      "Seconds of Use": 7500,
+      "Frequency of use": 80,
+      "Frequency of SMS": 20,
+      "Distinct Called Numbers": 15,
+      "Tariff Plan": 2
+    },
+    {
+      "Call Failure": 2,
+      "Complains": 0,
+      "Subscription Length": 12,
+      "Charge Amount": 2,
+      "Seconds of Use": 6500,
+      "Frequency of use": 45,
+      "Frequency of SMS": 12,
+      "Distinct Called Numbers": 10,
+      "Tariff Plan": 1
+    },
+    {
+      "Call Failure": 0,
+      "Complains": 0,
+      "Subscription Length": 36,
+      "Charge Amount": 5,
+      "Seconds of Use": 9000,
+      "Frequency of use": 120,
+      "Frequency of SMS": 35,
+      "Distinct Called Numbers": 25,
+      "Tariff Plan": 2
+    }
+  ],
+  "assumptions": {
+    "contact_cost": 8,
+    "retained_margin": 100,
+    "conditional_save_rate": 0.25
+  }
+}

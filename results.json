@@ -1,0 +1,204 @@
+{
+  "active_churn": 125,
+  "active_rows": 2368,
+  "conflicting_label_groups": 2,
+  "paired": {
+    "both_churn": 21,
+    "difference": 4,
+    "only_baseline_churn": 0,
+    "only_challenger_churn": 4,
+    "paired_group_bootstrap_95": [
+      1.0,
+      8.0
+    ],
+    "queue_overlap": 64
+  },
+  "relative_lift": 0.19047619047619047,
+  "release_gate": true,
+  "selected_baseline": "logistic",
+  "source_sha256": "696c3a1812267980751f30d19193a1b430ac4ad76172bb089e664c96813ead66",
+  "split": {
+    "test": {
+      "churn": 25,
+      "groups": 431,
+      "rows": 475
+    },
+    "train": {
+      "churn": 75,
+      "groups": 1295,
+      "rows": 1420
+    },
+    "tune": {
+      "churn": 25,
+      "groups": 431,
+      "rows": 473
+    }
+  },
+  "test": {
+    "boost": {
+      "average_precision": 0.8614455732693761,
+      "brier": 0.016152404700549378,
+      "churn_captured": 25,
+      "precision": 0.2631578947368421,
+      "recall": 1.0,
+      "slots": 95
+    },
+    "complaint": {
+      "average_precision": 0.6133525156597246,
+      "brier": null,
+      "churn_captured": 21,
+      "precision": 0.22105263157894736,
+      "recall": 0.84,
+      "slots": 95
+    },
+    "logistic": {
+      "average_precision": 0.7780302758086362,
+      "brier": 0.019934531643421086,
+      "churn_captured": 21,
+      "precision": 0.22105263157894736,
+      "recall": 0.84,
+      "slots": 95
+    }
+  },
+  "unique_feature_groups": 2157,
+  "validation_complaint": {
+    "ap": 0.6886708124220374,
+    "captures": 22
+  },
+  "validation_models": {
+    "boost": {
+      "candidates": [
+        {
+          "ap": 0.9063200940070504,
+          "captures": 23,
+          "setting": [
+            3,
+            0.1
+          ]
+        },
+        {
+          "ap": 0.8980369408369407,
+          "captures": 24,
+          "setting": [
+            3,
+            2.0
+          ]
+        },
+        {
+          "ap": 0.9003667915511062,
+          "captures": 23,
+          "setting": [
+            7,
+            0.1
+          ]
+        },
+        {
+          "ap": 0.9021913381814373,
+          "captures": 23,
+          "setting": [
+            7,
+            2.0
+          ]
+        },
+        {
+          "ap": 0.8964513749982992,
+          "captures": 24,
+          "setting": [
+            15,
+            0.1
+          ]
+        },
+        {
+          "ap": 0.8916323640028786,
+          "captures": 24,
+          "setting": [
+            15,
+            2.0
+          ]
+        }
+      ],
+      "setting": [
+        3,
+        2.0
+      ],
+      "sigmoid_calibrated": true,
+      "validation_ap": 0.8980369408369407,
+      "validation_captures": 24
+    },
+    "logistic": {
+      "candidates": [
+        {
+          "ap": 0.7728312989971897,
+          "captures": 20,
+          "setting": [
+            false,
+            0.01
+          ]
+        },
+        {
+          "ap": 0.8007060047984478,
+          "captures": 22,
+          "setting": [
+            false,
+            0.1
+          ]
+        },
+        {
+          "ap": 0.784407122101863,
+          "captures": 21,
+          "setting": [
+            false,
+            1.0
+          ]
+        },
+        {
+          "ap": 0.7773377435618881,
+          "captures": 21,
+          "setting": [
+            false,
+            10.0
+          ]
+        },
+        {
+          "ap": 0.764224538262748,
+          "captures": 22,
+          "setting": [
+            true,
+            0.01
+          ]
+        },
+        {
+          "ap": 0.777850134444411,
+          "captures": 21,
+          "setting": [
+            true,
+            0.1
+          ]
+        },
+        {
+          "ap": 0.7623727089984035,
+          "captures": 21,
+          "setting": [
+            true,
+            1.0
+          ]
+        },
+        {
+          "ap": 0.7567843454293037,
+          "captures": 21,
+          "setting": [
+            true,
+            10.0
+          ]
+        }
+      ],
+      "setting": [
+        false,
+        0.1
+      ],
+      "sigmoid_calibrated": true,
+      "validation_ap": 0.8007060047984478,
+      "validation_captures": 22
+    }
+  }
+}
