@@ -62,6 +62,8 @@ For offline reproduction, download the [publisher zip](https://archive.ics.uci.e
 
 ## AI contribution and limits
 
+An additional real CPU inference smoke test on the fictional review case used Qwen2.5-0.5B-Instruct Q4_K_M via llama.cpp b13733. The response contained an invalid action/citation structure; the verifier rejected it and retained the manual evidence. This tests safe fallback on one case, not model accuracy, review time or churn prevention.
+
 The predictive ranking result is a measured gain on this retrospective cohort. The language-model review is a different component. It is available through a local-only endpoint and its output is constrained to an action and required evidence IDs. The local service was unavailable during this run, so no LLM accuracy, speed or incremental value is claimed. Twelve automated checks passed, covering grouped split, fixed capacity, paired comparison, break-even guards, evidence validation and provider failure. The benchmark reproduced byte-for-byte; the local queue and offline review entry points were exercised.
 
 The next test should allocate the same independently adjudicated anonymized cases across manual and AI-assisted review, randomized and counterbalanced, and measure median time and correct disposition/evidence. Require 20% faster at equal accuracy. Aggregate call failures do not establish root cause; contact decisions require human judgment, applicable consent, actual margin and an experiment that measures retention response. No actual service recovery, incentive allocation or intervention is tested here.
