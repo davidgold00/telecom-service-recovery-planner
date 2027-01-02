@@ -62,6 +62,8 @@ For offline reproduction, download the [publisher zip](https://archive.ics.uci.e
 
 ## AI contribution and limits
 
+The local reviewer connects only to the loopback Ollama endpoint. It ignores environment proxies, rejects redirects and limits response size to 1 MiB; on failure the manual evidence card remains available.
+
 An additional real CPU inference smoke test on the fictional review case used Qwen2.5-0.5B-Instruct Q4_K_M via llama.cpp b13733. The response contained an invalid action/citation structure; the verifier rejected it and retained the manual evidence. This tests safe fallback on one case, not model accuracy, review time or churn prevention.
 
 The predictive ranking result is a measured gain on this retrospective cohort. The language-model review is a different component. It is available through a local-only endpoint and its output is constrained to an action and required evidence IDs. The local service was unavailable during this run, so no LLM accuracy, speed or incremental value is claimed. Twelve automated checks passed, covering grouped split, fixed capacity, paired comparison, break-even guards, evidence validation and provider failure. The benchmark reproduced byte-for-byte; the local queue and offline review entry points were exercised.

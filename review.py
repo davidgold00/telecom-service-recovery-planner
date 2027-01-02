@@ -3,7 +3,8 @@ import argparse
 import json
 import math
 from pathlib import Path
-from urllib.request import Request,urlopen
+from urllib.request import Request
+from local_http import open_local_json
 
 FIELDS={"complaint","call_failures","risk","selected","contact_cost","retained_margin","conditional_save_rate"}
 DEMO={"complaint":1,"call_failures":4,"risk":.35,"selected":True,"contact_cost":8,"retained_margin":100,"conditional_save_rate":.25}
@@ -68,8 +69,8 @@ def model(c,name):
     payload=json.dumps({"model":name,"messages":[
       {"role":"system","content":"Propose one allowed review action from supplied evidence. Return JSON exactly {action,citations}. Use the full required citation list for that action. No free prose. Never infer a cause or intervention effect."},
       {"role":"user","content":json.dumps(c)}],"format":"json","stream":False,"options":{"temperature":0}}).encode()
-    with urlopen(Request("http://127.0.0.1:11434/api/chat",payload,{"Content-Type":"application/json"}),timeout=90) as response:
-        return json.loads(json.loads(response.read())["message"]["content"])
+    request = Request("http://127.0.0.1:11434/api/chat", payload, {"Content-Type":"application/json"})
+    return json.loads(open_local_json(request)["message"]["content"])
 
 
 def review(case,mode,call=None):
